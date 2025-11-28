@@ -1,0 +1,199 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header{
+    background-color: #66bb6a;
+    height: 10vh;
+    color: white;
+}
+header h2{
+    display: block;
+    display: inline;
+    display: inline-block;
+    font-family: "Sansita Swashed", sans-serif;
+    width: 50%;
+    padding-left: 200px;
+    padding-top: 30px;
+
+}
+header nav{
+    display: block;
+    display: inline;
+    width: 40%;
+    display: inline-block;
+    text-align: end;
+}
+header nav a{
+    margin-left: 40px;
+    color: white;
+    text-decoration: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+}
+
+/* fim header  */
+
+/* sessão background  */
+.background{
+    height: 60hv;
+    background-image: url(./background-img.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding-top: 130px;
+}
+.background h1{
+    font-size: 5rem;
+    margin-bottom: 10px;
+    padding: 10px;
+    font-family: "Sansita Swashed", sans-serif;
+}
+.background p{
+    font-size: 1.7rem;
+    width: 90%;
+    margin-bottom: 30px;
+    margin-left: 100px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.background button{
+   background-color: #66bb6a;
+   color: white;
+   border: none;
+   padding: 15px 30px;
+   border-radius: 30px;
+   margin-bottom: 30px;
+   font-size: 15px;
+   font-weight: bold;
+}
+
+/* cards */
+
+.cards{
+  background-color: #f1f8e9;
+  text-align: center;
+}
+
+.card{
+  width: 20vw;
+  height: 40vh;
+  background-color: #ffffff;
+  border-radius: 20px;
+  border: solid rgb(255, 255, 255);
+  display: inline-block;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  margin-left: 20px;
+  padding: 10px;
+}
+.card img {
+  width: 100%;
+  height: 55%;
+  border-radius: 20px 20px;
+}
+.card h3 {
+  margin-top: 20px;
+  font-size: 1.70rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #2A2A2A;
+}
+.card p {
+  margin-top: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 14px;
+  color: #2A2A2A;
+}
+.card button {
+  margin-top: 20px;
+  padding: 8px;
+  background-color: #66bb6a;
+  color: #ffffff;
+  border: none;
+  font-size: 1rem;
+  border-radius: 20px;
+  height: 40px;
+  width: 100px;
+
+}
+
+/* forms  */
+
+.cadastro-voluntario{
+background-color: #f1f8e9;
+text-align: center;
+}
+.cadastro-voluntario h2{
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-size: 2rem;
+color: #2A2A2A;
+}
+.cadastro-voluntario p{
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+color: #767676;
+font-size: 20px;
+}
+form{
+background-color: #f1f8e9;
+padding: 20px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+form p{
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+margin-right: 940px;
+padding: 10px;
+font-weight: bold;
+color: #2A2A2A;
+
+
+}
+input{
+height:20px;
+width: 1000px;
+border-radius:30px;
+border: none;
+padding: 20px;
+}
+label{
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+margin-right: 920px;
+padding: 10px;
+font-weight: bold;
+color: #2A2A2A;
+}
+select{
+text-align: center;
+height:20px;
+width: 1000px;
+border-radius:30px;
+border: none;
+padding: 20px;
+}
+
+#botao-form {
+  background-color: #66bb6a;
+  color: white;
+  text-align: center;
+  font-size: 20px;
+  width: 1000px;
+  border-radius: 30px;
+  border: none;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+footer {
+  background-color: #66bb6a;
+  padding: 35px 0;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+
+/* footer  */
